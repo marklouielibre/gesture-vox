@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+numpy
+pandas
+scikit-learn
+joblib
+pyttsx3
+pyspellchecker
+PySide6-Essentials
